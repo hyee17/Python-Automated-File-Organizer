@@ -44,6 +44,10 @@ python src/organizer.py
 
 5. Check the automatically organised folders and the generated log file in `logs/`.
 
+## Example Output and Logs
+
+Attached screenshot in folder `outputs/`.
+
 ## Learning Objectives
 
 This project demonstrates practical Python skills, including file handling, directory management, conditional statements, duplicate detection, and logging.
