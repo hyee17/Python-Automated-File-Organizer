@@ -46,7 +46,7 @@ python src/organizer.py
 
 ## Example Output and Logs
 
-Attached screenshot in folder `outputs/`.
+Attached screenshots in folder `outputs/`.
 
 ## Learning Objectives
 
